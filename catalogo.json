@@ -1,0 +1,103 @@
+{
+  "version": "QA003-2026-12-26",
+  "moneda": "COP",
+  "categorias": [
+    {
+      "id": "velitas",
+      "nombre": "Velitas y tradición"
+    },
+    {
+      "id": "decoracion",
+      "nombre": "Decoración"
+    },
+    {
+      "id": "papeleria",
+      "nombre": "Papelería y stickers"
+    }
+  ],
+  "productos": [
+    {
+      "codigo": "RCD-001",
+      "codigoAnterior": "NAV-001",
+      "nombre": "Velitas de los Buenos Deseos",
+      "descripcion": "Caja de 10 velitas decoradas con mensajes de buenos deseos, pensada para acompañar momentos especiales y tradiciones de temporada.",
+      "presentacion": "Caja x10",
+      "precio": 10000,
+      "precioAprobado": true,
+      "grupo": "velitas",
+      "etiqueta": "Para compartir",
+      "imagen": "assets/velitas-buenos-deseos.webp",
+      "imagenAprobada": true,
+      "video": null,
+      "estadoComercial": "disponible",
+      "publicado": true
+    },
+    {
+      "codigo": "RCD-002",
+      "codigoAnterior": "NAV-002",
+      "nombre": "Pesebre Navideño con 10 Velitas",
+      "descripcion": "Presentación de pesebre navideño acompañado de 10 velitas decorativas. Solicite confirmación de precios y disponibilidad antes de realizar su pedido.",
+      "presentacion": "Pesebre + 10 velitas",
+      "precio": null,
+      "precioReferencia": 25000,
+      "precioAprobado": false,
+      "grupo": "velitas",
+      "etiqueta": "Temporada",
+      "imagen": "assets/pesebre-navideno.webp",
+      "imagenAprobada": true,
+      "video": null,
+      "estadoComercial": "disponible",
+      "publicado": true
+    },
+    {
+      "codigo": "RCD-003",
+      "codigoAnterior": "NAV-003",
+      "nombre": "Estrellas Portavelita con Banderín",
+      "descripcion": "Paquete de cinco bases portavelita con banderín. Las velas no están incluidas.",
+      "presentacion": "Paquete x5 de bases con banderín · Velas no incluidas",
+      "precio": null,
+      "precioReferencia": 3500,
+      "precioAprobado": false,
+      "grupo": "decoracion",
+      "etiqueta": "Detalles decorativos",
+      "imagen": "assets/estrellas-portavelita.webp",
+      "imagenAprobada": true,
+      "video": null,
+      "estadoComercial": "disponible",
+      "publicado": true
+    },
+    {
+      "codigo": "RCD-005",
+      "codigoAnterior": "NAV-005",
+      "nombre": "Stickers Navideños",
+      "descripcion": "Libretica con diez stickers decorativos de temporada. Consulte los diseños disponibles antes de hacer un pedido.",
+      "presentacion": "Libretica x10 stickers",
+      "precio": null,
+      "precioReferencia": 1000,
+      "precioAprobado": false,
+      "grupo": "papeleria",
+      "etiqueta": "Papelería",
+      "imagen": "assets/stickers-navidenos.webp",
+      "imagenAprobada": true,
+      "video": null,
+      "estadoComercial": "disponible",
+      "publicado": true
+    },
+    {
+      "codigo": "RCD-006",
+      "codigoAnterior": "NAV-006",
+      "nombre": "Imágenes Decorativas para Espigas",
+      "descripcion": "Paquete de cien imágenes decorativas para elaborar o personalizar espigas y otros detalles de temporada.",
+      "presentacion": "Paquete x100 imágenes",
+      "precio": 36000,
+      "precioAprobado": true,
+      "grupo": "decoracion",
+      "etiqueta": "Decoración",
+      "imagen": "assets/imagenes-espigas.webp",
+      "imagenAprobada": true,
+      "video": null,
+      "estadoComercial": "disponible",
+      "publicado": true
+    }
+  ]
+}
